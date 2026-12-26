@@ -106,17 +106,6 @@ It combines all five sheets and tells one story:
 - A business decline is not always the user's fault
 - The what-if number assumes each avoided technical failure becomes a success
 
-## 8. Quick answers
-
-**What did you do?**
-I analysed UPI bank data in Tableau to find how often payments fail and which banks to fix first.
-
-**Why State Bank of India, when others have higher rates?**
-Its rate is above average and its volume is huge, so fixing it helps the most payments.
-
-**What makes this more than charts?**
-Volume-weighted rates, separating the two failure types, a priority view and a what-if slider.
-
 ## Tools
 
 Tableau Public
